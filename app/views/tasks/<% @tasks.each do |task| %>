@@ -1,0 +1,5 @@
+This works
+
+  <% @tasks.each do |task| %>
+    <p><%= task.title %></p>
+  <% end %>

@@ -1,0 +1,12 @@
+<div class="container mt-5">
+
+  <h1 class="fw-bold">Add a new task below! 📋</h1>
+  <div>
+    <%= simple_form_for @task do |f| %>
+      <%= f.input :title %>
+      <%= f.input :details %>
+      <%= f.submit("Add task to list 📋", class: 'btn btn-primary')  %>
+    <% end %>
+    <%= link_to 'Back', tasks_path, class: 'btn btn-secondary mt-3' %>
+  </div>
+</div>
