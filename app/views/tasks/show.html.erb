@@ -4,6 +4,7 @@
 
     <p>Task Name: <%= @task.title %></p>
     <p>Description: <%= @task.details %></p>
+    <p>Status: <%= @task.completed? ? "This task has been completed 👌" : "This task is incomplete 😬" %></p>
 
     <p><%= link_to 'Edit this task', edit_task_path %> ✏️</p>
 

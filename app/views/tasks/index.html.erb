@@ -5,7 +5,7 @@
 
     <% @tasks.each do |task| %>
       <p>
-        <input type="checkbox" <%= "checked" if task.completed %> >
+        <input type="checkbox" class="checkbox" <%= "checked" if task.completed %>>
         <%= link_to "#{task.title}", task_path(task) %>
         <%= link_to task_path(task), data: { turbo_method: :delete, turbo_confirm: "Delete #{task.title}? 🤔" } do %>
           <i class="fa-solid fa-trash"></i>
